@@ -1,0 +1,33 @@
+ALGORITHM Sentence
+
+VAR
+    ch : CHAR
+    L, W, V : INTEGER
+
+BEGIN
+    L := 0
+    W := 1
+    V := 0
+
+    READ(ch)
+
+    WHILE ch <> '.' DO
+        L := L + 1
+
+        IF ch = ' ' THEN
+            W := W + 1
+        END_IF
+
+        IF ch = 'a' OR ch = 'e' OR ch = 'i' OR ch = 'o' OR ch = 'u' THEN
+            V := V + 1
+        END_IF
+
+        READ(ch)
+    END_WHILE
+
+    L := L + 1
+
+    WRITE(L)
+    WRITE(W)
+    WRITE(V)
+END
